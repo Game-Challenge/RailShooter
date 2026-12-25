@@ -23,3 +23,9 @@
 
 # Other binary formats
 *.dll filter=lfs diff=lfs merge=lfs -text
+"/ArgonAssault/Assets/Asset Packs/Standard Assets/Environment/Water/Water4/Models/OceanPlane.FBX" filter=lfs diff=lfs merge=lfs -text
+"/ArgonAssault/Assets/Asset Packs/StarSparrow/Meshes/Modules.FBX" filter=lfs diff=lfs merge=lfs -text
+"/ArgonAssault/Assets/Asset Packs/generic space enemy/Meshs/Modules.FBX" filter=lfs diff=lfs merge=lfs -text
+"/ArgonAssault/Assets/Asset Packs/generic space enemy/Meshs/Parts.FBX" filter=lfs diff=lfs merge=lfs -text
+"/ArgonAssault/Assets/SampleScenes/Models/GroundObstacles.FBX" filter=lfs diff=lfs merge=lfs -text
+"/ArgonAssault/Assets/SampleScenes/Models/GroundRunway.FBX" filter=lfs diff=lfs merge=lfs -text
